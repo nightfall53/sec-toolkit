@@ -6,3 +6,5 @@ Small PowerShell utilities for learning, system checks, and everyday dev work.
 | Tool | What it does |
 |---|---|
 | [New-SecurePassword](scripts/New-SecurePassword.ps1) | Generates a random password with a crypto RNG; one character from every enabled set is guaranteed, symbols optional. |
+| [Convert-TextBase64](scripts/Convert-TextBase64.ps1) | Encodes or decodes UTF-8 text as Base64. |
+| [Get-FileHashReport](scripts/Get-FileHashReport.ps1) | SHA-256 hash report for a file or folder, with optional CSV export for integrity manifests. |
