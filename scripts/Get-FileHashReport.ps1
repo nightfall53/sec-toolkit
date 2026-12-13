@@ -45,7 +45,7 @@ $results = foreach ($file in $files) {
 
 if ($OutputCsv) {
     $results | Export-Csv -NoTypeInformation -Encoding UTF8 -Path $OutputCsv
-    Write-Output "Wrote $($results.Count) hash(es) to $OutputCsv"
+    Write-Output "Wrote $(@($results).Count) hash(es) to $OutputCsv"
 }
 else {
     $results
